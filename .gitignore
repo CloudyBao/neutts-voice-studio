@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+*.gguf
+*.mtv
+*.wav
+*.flac
+*.zip
+*.nvstudio
+.DS_Store
