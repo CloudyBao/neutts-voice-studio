@@ -1,0 +1,18 @@
+NeuTTS Voice Studio Noncommercial License
+
+Copyright (c) 2026 CloudyBao. All rights reserved except as expressly granted below.
+
+1. Scope
+This license applies to the original source code and documentation in NeuTTS Voice Studio that the copyright holder has the right to license ("the Work"). NeuTTS, its model weights, third-party dependencies, and user-provided recordings and voice files are governed by their own applicable terms.
+
+2. Noncommercial permission
+Subject to this license, permission is granted to use, copy, modify, and redistribute the Work and modified versions solely for noncommercial purposes. A purpose is noncommercial if it is primarily neither intended for nor directed toward commercial advantage or monetary compensation. Commercial use, including use in paid products or services or for internal commercial operations, requires separate prior written permission from the copyright holder. Redistribution must retain the copyright notice and this license and apply these same terms to the portions derived from the Work.
+
+3. Anthropic restriction
+This license grants no permission to Anthropic PBC, its controlled affiliates, or any person or entity acting on their behalf to use, reproduce, modify, or redistribute the Work. Recipients may not submit or make the Work available to Anthropic products or services, including Claude, for processing. The restriction includes use of the Work for AI training, fine-tuning, evaluation, or inference by or on behalf of Anthropic.
+
+4. Reserved rights
+All rights not expressly granted are reserved. This license does not limit rights that cannot lawfully be restricted or permissions granted separately by law or by the terms of the hosting platform.
+
+5. Disclaimer
+The Work is provided "AS IS", without warranty of any kind. To the extent permitted by applicable law, the copyright holder is not liable for claims, damages, or other liability arising from the Work or its use.
